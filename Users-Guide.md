@@ -7,7 +7,7 @@ Tacitus consists of three views (Home, List and Network). The Home view allows y
 
 Create a New Project - File->New
 
-Open an Exisiting Project - File->Open
+Open an Existing Project - File->Open
 
 Start Network View - Graph->Network
 
@@ -23,9 +23,11 @@ Nickname - The label for this node.
 
 Description - More detailed description of this node.
 
-File Location - Intended only for nodes of the "Document" type. Store file path or URL of a document. I usually cut and paste URLs from a browser. For files, use the Browse... button to naviate to its location.
+File Location - Intended only for nodes of the "Document" type. Store file path or URL of a document. For websites, I usually cut and paste URLs from a browser. For files, use the "Browse..." button to navigate to its location.
 
-### Broswer
+Click the ">>" button to stage the information above into a queue.  Enter the info for more nodes if needed. Then proceed to the Network View to add them to your project.
+
+### Browser
 
 The bottom half of the Home View is an internet browser. Clicking on a Document node in either the Network or List views will feed the file location to this browser. Sometimes you need to close the Network or List view for this operation to occur.
 
@@ -37,20 +39,24 @@ Scroll - Press Page Up or Page Down button on keyboard.
 
 ## Network View
 
-Interrogate Node - click on any node to see its description and its parent child relationships.
+Left-click Node - Centers the view on the clicked node, provides that node's description, and highlights its parent-child relationships.
 
-Add a node - Press 'N' on your keyboard and click on the map to place a new node that has the information staged on the Home View.
+Right-click Node - Automatically organizes it parent and child nodes around the node clicked.
 
-Add a Link - Press 'E' on your keyboard, then click and drag from parent node to child node to establish a link.
+Right-click and Drag - Moves a node to new location on map.
 
-Delete Node - Press 'Delete' on your keyboard, then click on the offending node to delete.
+Directional arrows - Pan view of the map.
 
-Delete Link - Press 'Backspace' on your keyboard, then click and drag from parent node to child node to delete.
+Add Node Button - Adds a node from the queue created in Home View to the map. Click on the map to place a new node that has the information staged on the Home View. Hot key = 'N'
 
-Move a Node -
+Add Edge Button - Click and drag from parent node to child node to establish a link. Hot key = 'E'
 
-Move a Node and all of its child nodes - Tap the 'Left Control Button' on your keyboard, then Click and drag a node to its new location. All of the child nodes should move with it.
+Open Doc Button - Click on Document node to return to the Home view and open the associated file.  Save your changes first!
 
-Save Changes - Press 'F1' on your keyboard.
+Save Button - Saves changes to nodes and edges.  Hot key = 'F1'
 
-Scroll around the map - Use directional arrows on your keyboard.
+Delete Node Button - Click on the offending node to delete. Hot key = 'Delete'
+
+Delete Edge Button - Click and drag from parent node to child node to delete the edge between them. Hot key = 'Backspace'
+
+Undo Button - Undo the last change made to nodes and edges.
